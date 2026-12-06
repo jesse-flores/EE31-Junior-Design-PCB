@@ -1,6 +1,8 @@
 # EE31: Junior Design - Altium PCB Files
 
-This branch is primarily managed by Jesse Flores and Dagbegnon Amouzou and will be updated across the semester until completion of EE31: Junior Design at Tufts University.
+Original code and file base found [here](https://github.com/Jeffrso/Junior-Design-Project/tree/PCB_Design).
+
+The branch is primarily managed by Jesse Flores and Dagbegnon Amouzou and was updated across the semester until completion of EE31: Junior Design at Tufts University.
 
 Board design has been handled by Jesse.
 
