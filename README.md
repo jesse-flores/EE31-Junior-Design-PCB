@@ -31,7 +31,7 @@ A full spreadsheet containing the necessary changes to the original board printe
 
 
 # Application
-[PCBs Fabricated](Documents/assets/20261110_104458~2.jpg)
+![PCBs Fabricated](Documents/assets/20261110_104458~2.jpg)
 
 ## Project Overview
 
